@@ -1,8 +1,8 @@
 Welcome to the MoodleSync "Getting started" wiki! Here you will find a brief explanation on how to configure your Moodle-Platform to use MoodleSync, install the application and use it.
 
 ## Needed configurations of your Moodle-Platform
-To use MoodleSync, the Moodle-Plugin "sync_service" must be installed. Download- and installation-instructions can be found in its GitHub reporsitory [here](https://github.com/lectureStudio/moodle-local_sync_service).
-Furthermore use the instructions inside the [wiki](https://github.com/lectureStudio/moodle-local_sync_service/wiki/Installation-and-configuration) to configure your Moodle-Platform and give users the permissions to use the Moodle Plugin.
+To use MoodleSync, the Moodle-Plugin "sync_service" must be installed. Download- and installation-instructions can be found in its GitHub reporsitory [here](https://github.com/MoodleSync/sync-plugin).
+Furthermore use the instructions inside the [wiki](https://github.com/MoodleSync/sync-plugin/wiki/Installation-and-configuration) to configure your Moodle-Platform and give users the permissions to use the Moodle Plugin.
 
 ##  Installation and first steps
 The easiest way to use the application is to download the ZIP-archive published with each release (MoodleSync-1.0.XX-windows-x86_64.zip). After unzipping the archive inside a dedicated directory, open the directory and start the application via the MoodleSync.exe.
