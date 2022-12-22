@@ -1,6 +1,6 @@
 The MoodleSync Command-line Interface (cli) offers the possibility to synchronize files to a Moodle-Platform via lines of text. This feature can be used to automate workflows via scripting.
 
-To use the the command-line interface, the Moodle-Plugin "sync_service" must be installed and configured. Download- and installation-instructions can be found in its GitHub reporsitory [here](https://github.com/lectureStudio/moodle-local_sync_service).
+To use the the command-line interface, the Moodle-Plugin "sync_service" must be installed and configured. Download- and installation-instructions can be found in its GitHub reporsitory [here](https://github.com/MoodleSync/sync-plugin).
 
 Note: Up to now it is only possible to upload files to Moodle and publish them inside a specified course and section. 
 
