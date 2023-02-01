@@ -11,9 +11,12 @@ To use the command-line interface, several parameters are needed:
 * Parameter 3: "p" or "path": With the help of this parameter the file that should be uploaded and published could be determined. Please provide the path to it.
 * Parameter 4: "l" or "log-in": The command-line interface uses a config-file to retrieve necessary information about the Moodle-Platform and the user-specific token. This config-file should be created manually (see blow) and needs to be provided via its path.
 
-Furthermore in the following screenshot, a complete argument list is shown:
+In the following you can see a complete call, using the tool:
 
-![The arguments should look like this](https://github.com/lectureStudio/MoodleSync/blob/main/doc/cliparams.png)
+```
+...\moodle-sync-cli.exe -c 1289 -s 3 -p "C:\Users\userA\Desktop\example.xlsx" - l "C:\Users\userA\Desktop\moodleData.properties"
+```
+
 
 ## Authentication
 To be able to upload files you have to authenticate yourself to the Moodle platform. You have two options:
