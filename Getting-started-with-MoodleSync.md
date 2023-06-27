@@ -41,7 +41,7 @@ MoodleSync offers the possiblity to quickly and efficiently upload new files/ fo
 * To support the utilization of the MoodleSync CI-Tool, you can determine the course-id and section-id by selecting a course-module inside the relevant section. The dedicated course-id and section-id are displayed at the bottom (13).
 
 <p float="left">
-  <img src="https://github.com/MoodleSync/sync-app/blob/main/doc/images/StudentModeLabeled.png" width="500" />
-  <img src="https://github.com/MoodleSync/sync-app/blob/main/doc/images/TrainerModeLabeled.png" width="500" /> 
+  <img src="https://github.com/MoodleSync/sync-app/blob/main/doc/images/StudentModeLabeled.png" width="450" />
+  <img src="https://github.com/MoodleSync/sync-app/blob/main/doc/images/TrainerModeLabeled.png" width="450" /> 
 </p>
 
