@@ -40,4 +40,7 @@ MoodleSync offers the possiblity to quickly and efficiently upload new files/ fo
 * Adding a new course-section: By adding a new directory inside the courses subdirectory you can add a new section. The new section will be displayed at the bottom of the course inside the application (12). You can add it by checking the "execute"-CheckBox and executing the synchronization. Note: Due to an Moodle-intern functionality, Moodle might change the name of the following course-sections if they are numbered. This can cause some local problems with the course-sections subdirectories and can be prevented by not using automatically created sections.
 * To support the utilization of the MoodleSync CI-Tool, you can determine the course-id and section-id by selecting a course-module inside the relevant section. The dedicated course-id and section-id are displayed at the bottom (13).
 
-![Screenshot 2023-02-03-Edited](https://user-images.githubusercontent.com/84562485/222393625-29dc17db-54f2-47bf-905b-473faf30c2c2.png)
+![Student Mode](https://github.com/MoodleSync/sync-app/blob/main/doc/images/StudentModeLabeled.png)
+![Trainer Mode](https://github.com/MoodleSync/sync-app/blob/main/doc/images/TrainerModeLabeled.png)
+![Settings Page](https://github.com/MoodleSync/sync-app/blob/main/doc/images/Settings.png)
+![Folderstructure](https://github.com/MoodleSync/sync-app/blob/main/doc/images/Folderstructure.png)
