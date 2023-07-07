@@ -5,7 +5,7 @@ To use the course-modification functions of MoodleSync, the Moodle-Plugin "sync_
 Furthermore use the instructions inside the [wiki](https://github.com/MoodleSync/sync-plugin/wiki/Installation-and-configuration) to configure your Moodle-Platform and give users the permissions to use the Moodle Plugin.
 
 ##  Installation and first steps
-The easiest way to use the application is to download the zip-archive published with each release (MoodleSync-1.0.XX-windows-x86_64.zip). After unzipping the archive inside a dedicated directory, open the directory and start the application via the MoodleSync.exe.
+The easiest way to use the application is to download the zip-archive published with each release (MoodleSync-1.0.XX-windows-x86_64.zip). After unzipping the archive inside a dedicated directory, open the directory and start the application via the moodle-sync-fx.exe.
 
 After the application launched, the first step to do is to open the settings page via the button in the top right corner. The following settings must be set:
 * Root directory: Please choose a directory in which the application will create sub-directories for each Moodle-course, that should be synchronized via the application.
