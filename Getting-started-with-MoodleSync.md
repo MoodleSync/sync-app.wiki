@@ -15,7 +15,7 @@ After the application launched, the first step to do is to open the settings pag
 **Note: If you only want to use the ["Course participant functions"](https://github.com/MoodleSync/sync-app/wiki/Getting-started-with-MoodleSync/_edit#course-participant-functions) of MoodleSync, you can use the token from the Moodle Mobile App, found similarly: ... -> Security Keys -> Moodle mobile web service. Furthermore the next three steps are not relevant.**
 
 * Moodle-Platform File formats: Specify which files should be uploaded to the Moodle-Platform by adding the used file formats. Note: please use the given syntax by using commas and no spaces.
-* Fileserver provider: Until now you can only use a Panopto cloud to upload large video files (FTP support needs some adaptions before it can be used). To use a Panopto cloud please follow the steps under ["How to upload files to a Panopto cloud"](https://github.com/MoodleSync/sync-app/wiki/Getting-started-with-MoodleSync/_edit#course-participant-functions).
+* Fileserver provider: Until now you can only use a Panopto cloud to upload large video files (FTP support needs some adaptions before it can be used). To use a Panopto cloud please follow the steps under ["How to upload files to a Panopto cloud"](https://github.com/MoodleSync/sync-app/wiki/How-to-upload-files-to-a-Panopto-cloud).
 
 * Futhermore you can choose if files with unknown fileformats should be displayed (note: they are disabled and cannot be synchronized).
 
