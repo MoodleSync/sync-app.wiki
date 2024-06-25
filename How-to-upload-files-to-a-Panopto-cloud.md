@@ -3,8 +3,8 @@ MoodleSync offers the possibility to upload videos to a generic Panopto Video Cl
 ## Setting-up a Panopto Video Cloud API-Client
 In order to upload video files to a Panopto Video Cloud via MoodleSync, you need to create a so called API-Client. 
 
-This can be done in the Panopto Ui: 
-1. click in the top right corner of the Panopto web page to open a drop-down menu where you can find the "User Settings". 
+This can be done in the Panopto UI: 
+1. Click in the top right corner of the Panopto web page to open a drop-down menu where you can find the "User Settings". 
 2. Inside the "User Settings" go to "API-Clients" and choose "Create a new API-Client".
 3. Add a name for your API-Client and leave the "Client-URL" empty. Furthermore choose the "Server-side Web Application", because this type doesn´t require to add your Panopto-Username and Panopto-Password into the application.
 The fields "CORS Origin URL" and "Post Logout Redirect URL" can be left out. Add "http://localhost:9127/Callback" to the "Redirect URL".
